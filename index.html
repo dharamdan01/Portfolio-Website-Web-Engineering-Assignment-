@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+
+  <div class="container">
+    <a href="#" class="logo">Dharam Dan</a>
+    <input type="checkbox" id="menu-btn">
+    <label for="menu-btn" class="menu-icon"><span></span></label>
+    <nav>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+    </nav>
+  </div>
+
+</header>
+
+<section id="home" class="hero">
+
+  <div class="container hero-box">
+    <div class="text">
+      <h1>Hi, I'm Dharam Dan</h1>
+      <p>Frontend Developer creating clean and responsive websites.</p>
+      <a href="#projects" class="btn">See Projects</a>
+    </div>
+    <div class="img">
+      <img src="/profile picture.jpeg" alt="Profile">
+    </div>
+  </div>
+
+</section>
+
+<section id="about" class="section">
+
+  <div class="container">
+
+    <h2>About Me</h2>
+    <p>I'm Dharam Dan, a passionate Frontend Developer and Software Engineering student who loves turning creative ideas into clean, responsive, and interactive web experiences. I specialize in building modern interfaces using HTML, CSS, JavaScript, and React. I enjoy exploring new technologies, improving UI/UX design, and developing projects that make technology simple and enjoyable for everyone.</p>
+  </div>
+
+</section>
+
+<section id="skills" class="section gray">
+
+  <div class="container">
+
+    <h2>My Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>HTML</h3></div>
+      <div class="card"><h3>CSS</h3></div>
+      <div class="card"><h3>JavaScript</h3></div>
+      <div class="card"><h3>React</h3></div>
+    </div>
+  </div>
+
+</section>
+
+<section id="projects" class="section">
+
+  <div class="container">
+
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="/music-player-project.png" alt="">
+        <h3>Music Player</h3>
+        <p>Simple responsive music player UI.</p>
+      </div>
+      <div class="card">
+        <img src="/personal portfolio project.webp" alt="">
+        <h3>Portfolio</h3>
+        <p>Personal website with light colors and animations.</p>
+      </div>
+      <div class="card">
+        <img src="/meme verse js-project.jpg" alt="">
+        <h3>MemeVerse</h3>
+        <p>Interactive meme platform built with React.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="contact" class="section gray">
+
+  <div class="container">
+    <h2>Contact Me</h2>
+    <form action="mailto:dharamdancharan85@gmail.com" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </div>
+  
+</section>
+
+<footer>
+  <p>© <span id="year"></span> Dharam Dan</p>
+</footer>
+
+</body>
+</html>
